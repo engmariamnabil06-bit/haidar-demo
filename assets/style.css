@@ -343,3 +343,8 @@ video,iframe{max-width:100%}
 
 /* header mark = his face */
 .mark-photo{background-image:url(cut.webp)!important;background-repeat:no-repeat!important;background-size:236%!important;background-position:50% 2%!important;background-color:var(--rock)!important;box-shadow:0 6px 14px -10px rgba(43,18,32,.9)}
+
+/* readable hover on dark contexts: outlined buttons keep a light label on a tinted fill */
+.btn-on-dark,.on-dark .btn-line{color:var(--sand);border-color:rgba(247,235,220,.34);background:transparent}
+.btn-on-dark:hover,.on-dark .btn-line:hover{background:rgba(247,235,220,.13);border-color:var(--amber-2);color:var(--sand)}
+.btn-on-dark:focus-visible,.on-dark .btn-line:focus-visible{outline:2px solid var(--amber-2);outline-offset:2px}
