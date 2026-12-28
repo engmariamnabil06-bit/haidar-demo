@@ -250,7 +250,7 @@ video,iframe{max-width:100%}
 /* ================= published footer (lrnflix structure) ================= */
 .sf{position:relative;background:#24101B;color:#F7EBDC;border-top:1px solid rgba(247,235,220,.12);padding:clamp(52px,6.5vw,88px) 0 clamp(28px,3.4vw,44px)}
 .sf-wrap{width:min(1320px,100% - clamp(36px,8vw,120px));margin:0 auto}
-.sf-grid{display:grid;grid-template-columns:minmax(0,560px) minmax(240px,330px);justify-content:start;gap:clamp(36px,7vw,120px);align-items:start}
+.sf-grid{display:grid;grid-template-columns:minmax(0,560px) minmax(240px,330px);justify-content:space-between;gap:clamp(36px,7vw,120px);align-items:start}
 .sf-left{max-width:560px;display:grid;gap:0;justify-items:stretch}
 .sf-id{display:flex;align-items:center;gap:22px}
 .sf-face{width:74px;height:74px;border-radius:16px;overflow:hidden;flex:0 0 auto;display:grid;place-items:end center;background:rgba(247,235,220,.04);border:1px solid rgba(247,235,220,.12)}
