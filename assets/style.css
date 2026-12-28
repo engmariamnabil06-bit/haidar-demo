@@ -348,3 +348,14 @@ video,iframe{max-width:100%}
 .btn-on-dark,.on-dark .btn-line{color:var(--sand);border-color:rgba(247,235,220,.34);background:transparent}
 .btn-on-dark:hover,.on-dark .btn-line:hover{background:rgba(247,235,220,.13);border-color:var(--amber-2);color:var(--sand)}
 .btn-on-dark:focus-visible,.on-dark .btn-line:focus-visible{outline:2px solid var(--amber-2);outline-offset:2px}
+
+/* ---------- v29: core-sample section markers ---------- */
+.core{display:flex;align-items:center;gap:12px;margin-bottom:16px;font-size:10.5px;font-weight:800;letter-spacing:.16em;color:var(--muted-t);font-family:'Tajawal'}
+.core .cn{color:var(--rose);white-space:nowrap}
+.core .cd{white-space:nowrap;color:rgba(113,89,102,.75)}
+.core i{flex:1;height:10px;border-radius:2px;border:1px solid var(--line-strong);
+  background:linear-gradient(180deg,var(--rose) 0 30%,var(--amber) 30% 52%,var(--rock-3) 52% 74%,var(--sand-3) 74% 100%)}
+.on-dark .core .cn{color:var(--amber-2)}
+.on-dark .core .cd{color:rgba(198,175,163,.75)}
+.on-dark .core i{border-color:rgba(247,235,220,.22)}
+@media(max-width:820px){.core{font-size:9.5px;letter-spacing:.1em;gap:8px}.core .cd{display:none}}
