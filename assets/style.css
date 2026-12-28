@@ -407,3 +407,9 @@ video,iframe{max-width:100%}
 .sf-face img{object-fit:cover;object-position:center 22%}
 .sf-nm{align-content:center}
 @media (max-width:560px){.sf-face{width:56px;height:56px;border-radius:13px}}
+
+/* v35: footer identity block sits on one shared right edge - portrait rightmost, name to its left,
+   then the two credit lines right-aligned to the same edge */
+.sf-id{justify-content:flex-start}
+.sf-credit{align-items:flex-end;justify-items:end;text-align:right}
+.sf-credit .sf-powered,.sf-credit .sf-built{text-align:right}
