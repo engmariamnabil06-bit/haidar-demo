@@ -359,3 +359,36 @@ video,iframe{max-width:100%}
 .on-dark .core .cd{color:rgba(198,175,163,.75)}
 .on-dark .core i{border-color:rgba(247,235,220,.22)}
 @media(max-width:820px){.core{font-size:9.5px;letter-spacing:.1em;gap:8px}.core .cd{display:none}}
+
+/* ---------- v30: flow rail + sample trays ---------- */
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:4px}
+.fl{position:relative;display:grid;grid-template-columns:auto 1fr;gap:15px;align-items:start;
+  background:rgba(255,255,255,.045);border:1px solid rgba(247,235,220,.16);border-radius:14px;
+  padding:19px 19px 21px;overflow:hidden;transition:border-color .2s ease,background .2s ease}
+.fl .fb{position:absolute;inset-inline:0;top:0;height:3px;opacity:.6;
+  background:linear-gradient(90deg,var(--amber-2) 0 34%,var(--rose-2) 34% 62%,rgba(247,235,220,.4) 62% 100%)}
+.fl .fn{font-family:'Baloo Bhaijaan 2';font-weight:800;font-size:20px;line-height:1.1;color:rgba(247,235,220,.34);
+  letter-spacing:.02em;padding-inline-end:14px;border-inline-end:1px solid rgba(247,235,220,.16);min-width:30px}
+.fl h3{font-size:16.5px;color:var(--sand);font-family:'Baloo Bhaijaan 2';line-height:1.5}
+.fl p{font-size:13.6px;color:#C6AFA3;margin-top:6px;line-height:1.8}
+.fl:hover{border-color:rgba(243,190,106,.5);background:rgba(255,255,255,.075)}
+.fl.lead,.fl.close{padding:21px 21px 23px}
+.fl.lead .fn{font-size:26px;color:var(--amber-2);opacity:.95}
+.fl.lead h3{font-size:19px}
+.fl.lead p{font-size:14.2px}
+.fl.close .fn{font-size:22px;color:rgba(247,235,220,.5)}
+.fl.close h3{font-size:18px}
+.tray-grid{align-items:stretch}
+.tray{position:relative;display:flex;flex-direction:column;overflow:hidden;padding-top:26px;transition:border-color .2s ease,transform .2s ease}
+.tray::before{content:"";position:absolute;inset-inline:0;top:0;height:4px;opacity:.85;
+  background:linear-gradient(90deg,var(--amber) 0 40%,var(--rose) 40% 72%,var(--rock-3) 72% 100%)}
+.tray:nth-child(2)::before{background:linear-gradient(90deg,var(--rose) 0 38%,var(--amber-2) 38% 70%,var(--sand-3) 70% 100%)}
+.tray:nth-child(3)::before{background:linear-gradient(90deg,var(--rock-3) 0 40%,var(--rose-2) 40% 72%,var(--amber) 72% 100%)}
+.tray .chip{margin-top:auto;align-self:flex-start;margin-bottom:0;margin-top:14px}
+.tray:hover{border-color:var(--line-strong);transform:translateY(-2px)}
+@media (max-width:900px){.flow{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.flow{grid-template-columns:1fr}}
+
+/* v31: portrait credit face in the footer + official planet mark */
+.sf-credit-face{width:20px;height:20px;object-fit:contain;margin-inline-end:7px;vertical-align:-5px;display:inline-block}
+.sf-powered img{width:18px;height:18px;border-radius:0}
