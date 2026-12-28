@@ -42,7 +42,7 @@ if(t){
 
 // reveal on scroll
 (function(){
-  var els=document.querySelectorAll('section, .layer, .card, .qa, .video-block');
+  var els=document.querySelectorAll('section, .layer, .card, .qa, .video-block, .sf-main > *, .sf-contact, .sf-bottom');
   if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){
     els.forEach(function(e){e.classList.add('reveal','in')}); return;
   }
